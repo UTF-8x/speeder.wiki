@@ -1,5 +1,3 @@
-## Running in Docker
-
 Running Speeder in docker is very simple. Speeder does not need any persistent storage.
 
 **Ookla EULA Warning:** The Speeder image contains the Ookla Speedtest CLI. Unfortunately the CLI requires the user to manually, interactively confirm the [EULA](https://www.speedtest.net/about/eula). There is a workaround for this included in the image and you will need to explicitly agree to the EULA by setting the `SPEEDER_OOKLA_EULA` environment variable to `ACCEPT`.
