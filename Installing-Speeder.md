@@ -67,9 +67,9 @@ This process should be identical for Linux, Windows, macOS and any other support
       }
    }
    ```
-   See [Configuration](/configuration) for more info.
+   See [Configuration](Configuration) for more info.
 3. Run the Speeder binary
 
 **After Speeder launches, the metrics endpoint will be available at [http://localhost:5000/metrics](http://localhost:5000/metrics).**
 
-See [Exported Metrics](/exported-metrics) for more information.
+See [Exported Metrics](Exported-Metrics) for more information.
