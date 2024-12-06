@@ -32,6 +32,8 @@ In addition, to use the automated install script on Linux, you will need:
 
 And that's it!
 
+The binaries are installed in `/var/lib/speeder`, configuration is in `/etc/speeder`.
+
 ## Manual Install
 
 This process should be identical for Linux, Windows, macOS and any other supported OSs.
